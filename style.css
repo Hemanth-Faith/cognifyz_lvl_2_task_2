@@ -1,0 +1,78 @@
+/* Gradient hero background */
+.bg-gradient {
+  background: linear-gradient(135deg, #ec4899, #a855f7);
+}
+/* Hero card in right column */
+.hero-card {
+  border: 0;
+}
+
+.hero-card ol li {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  
+}
+/* Scroll hint */
+.scroll-hint .scroll-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 2px solid #000000;
+  display: inline-block;
+  position: relative;
+}
+
+.scroll-hint .scroll-dot::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: #ffffff;
+  transform: translate(-50%, -50%);
+}
+
+.scroll-dot-link {
+  text-decoration: none;
+}
+
+/* Section spacing and visual separation */
+main > section {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+#roadmap {
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+  box-shadow: 0 8px 16px rgba(15, 23, 42, 0.08);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Platforms section title underline */
+#platforms h2 {
+  border-bottom: 2px solid rgba(148, 163, 184, 0.4);
+  padding-bottom: 0.5rem;
+}
+
+/* Existing card tweaks kept */
+.card-img-top {
+  height: 190px;
+  object-fit: cover;
+}
+
+.platform-card .card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.platform-card .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12);
+}
+
+button[data-filter].active {
+  color: #fff !important;
+}
